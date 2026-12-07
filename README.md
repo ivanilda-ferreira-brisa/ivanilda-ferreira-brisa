@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Olá! Eu sou a Ivanilda 👋</h1>
+  <h1>Olá! 👋</h1>
   <p>Bem-vinda(o) ao meu perfil no GitHub!</p>
 
   <!--  GIF -->
