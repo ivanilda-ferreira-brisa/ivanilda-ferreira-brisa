@@ -3,7 +3,7 @@
   <p>Bem-vinda(o) ao meu perfil no GitHub!</p>
 
   <!--  GIF -->
-  <img width="330" height="120" alt="TheSimpsonsInternetGIF" src="https://github.com/user-attachments/assets/1a7169af-60a6-47a8-87e6-9a6be3a220d0" />
+  <img width="300" height="120" alt="TheSimpsonsInternetGIF" src="https://github.com/user-attachments/assets/1a7169af-60a6-47a8-87e6-9a6be3a220d0" />
   <br/><br/>
 
   <!-- Cartões de Estatísticas alinhados -->
